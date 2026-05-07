@@ -1,4 +1,4 @@
-mrmafia os, sys
+import os, sys
 try:os.system('git pull')
 except:pass
 try:os.system('xdg-open https://www.youtube.com/@mafiams16')
